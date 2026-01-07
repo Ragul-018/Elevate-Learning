@@ -71,7 +71,15 @@ export const Hero: React.FC = () => {
             Book Free Consultation
             <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
           </Button>
-          <Button variant="outline" size="lg" className="group">
+          <Button
+            variant="outline"
+            size="lg"
+            className="group"
+            onClick={() => {
+              const target = document.getElementById("courses");
+              if (target) target.scrollIntoView({ behavior: "smooth" });
+            }}
+          >
             <PlayCircle className="mr-2 w-4 h-4 text-slate-500" />
             View Courses
           </Button>

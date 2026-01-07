@@ -61,7 +61,7 @@ export const Courses: React.FC = () => {
             have a scientifically designed curriculum for you.
           </p>
         </div>
-        <Button variant="outline">View Full Curriculum</Button>
+        <Button variant="outline" onClick={handleLearnMore}>View Full Curriculum</Button>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
